@@ -1,4 +1,4 @@
-## THIS IS ONLY A PROTOTYPE FOR MY CHESSQUEST (not intended to be used and will not be maintained)
+## THIS IS ONLY A PROTOTYPE (not intended to be used and will not be maintained)
 
 # Chessora
 
